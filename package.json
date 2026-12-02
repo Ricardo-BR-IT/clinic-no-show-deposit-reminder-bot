@@ -1,0 +1,10 @@
+{
+  "name": "@ricardo-br-it/clinic-no-show-deposit-reminder-bot",
+  "version": "1.0.0",
+  "description": "Eliminates medical/dental appointment no-shows by collecting micro-deposits via Pix/Card prior to confirmation.",
+  "main": "index.js",
+  "bin": {
+    "clinic-no-show-deposit-reminder-bot": "./index.js"
+  },
+  "license": "MIT"
+}
